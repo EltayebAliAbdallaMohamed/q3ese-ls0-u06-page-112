@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>intro_ls_page_101_activity A</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      font-size: larger;
+      font-weight: bold;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0;
+      padding: 1em;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    main {
+      max-width: 600px;
+      background: white;
+      padding: 1.5em;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    button {
+      background: none;
+      border: 2px solid #0078d4;
+      color: #0078d4;
+      font-size: 20px;
+      margin: 5px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover:not(:disabled) {
+      background-color: #0078d4;
+      color: white;
+    }
+
+    button:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    input[type="number"] {
+      font-size: 14px;
+      width: 60px;
+      margin-right: 10px;
+      text-align: center;
+    }
+
+    #keyWords {
+      text-align: center;
+      color: #0078d4;
+      font-size: 1.3em;
+      margin-bottom: 10px;
+    }
+
+    #english {
+      color: #444;
+    }
+
+    #q {
+      background: #0078d4;
+      color: white;
+      padding: 3px 8px;
+      border-radius: 4px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .controls {
+      margin-top: 1em;
+      text-align: center;
+    }
+
+    details {
+      margin-top: 0.5em;
+    }
+
+    small {
+      color: #777;
+      font-weight: normal;
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 1em 0;
+      font-size: 0.9em;
+      color: #555;
+    }
+
+    footer span {
+      color: #0078d4;
+      font-weight: bold;
+    }
+
+    /* --- Ensure the two table details are stacked vertically on all screen sizes --- */
+    section.general.info,
+    section.activity {
+      width: 100%;
+      max-width: 600px;
+      box-sizing: border-box;
+    }
+
+    section.general.info details,
+    section.activity details {
+      display: block;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      background: white;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+      margin: 0.5em 0;
+    }
+
+    section.general.info details summary,
+    section.activity details summary {
+      cursor: pointer;
+      font-weight: bold;
+      color: #0078d4;
+      margin-bottom: 10px;
+    }
+
+    section.general.info details summary::-webkit-details-marker,
+    section.activity details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9em;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    .table-container {
+      overflow-x: auto;
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 0.6em;
+      }
+      #q { font-size: 0.9em; }
+      button { font-size: 18px; padding: 4px 8px; }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="general info">
+    <details id="table1">
+      <summary>General Information</summary>
+      <div class="table-container">
+        <table>
+          <tr>
+            <th>Teacher's Name & ID</th>
+            <th>Track & Strand</th>
+            <th>Section & Room Number & Building</th>
+            <th>Timetable</th>
+          </tr>
+          <tr>
+            <td>Eltayeb Mohamed<br> M2036651</td>
+            <td>English 101<br>Q SKILLS INTRO - Listening & Speaking</td>
+            <td>Section 44670<br>G201<br>Humanities Building</td>
+            <td>Sunday to Thursday<br>Session 1: 9:00 - 10:15<br>Session 2: 10:35 - 11:50</td>
+          </tr>
+        </table>
+      </div>
+    </details>
+  </section>
+
+  <section class="activity">
+    <details id="table2">
+      <summary>Page 101 - Activity A</summary>
+      <div class="table-container">
+        <table>
+          <tr>
+            <th>Description of Activity</th>
+            <th>Type of Interaction</th>
+            <th>Assessment</th>
+            <th>Feedback</th>
+          </tr>
+          <tr>
+            <td>Students listen to excerpts from the audio on page 101, then answer comprehension questions.</td>
+            <td>T-Ss<br>Ss-Ss</td>
+            <td>The students are assessed based on their ability to choose the correct answer.</td>
+            <td>ICQs<br>CCQs<br>Elicitation</td>
+          </tr>
+        </table>
+      </div>
+    </details>
+  </section>
+  <section class="textbook">
+    <p>
+      A. APPLY. <br>Read the sentences. Complete each sentence with the adjective form of the words:<br>
+      worry.<br> interest.<br>excite.<br> confuse.<br>.
+1.	Mary worries about school. She is always A. worry. B. worrying. C. worried.
+2.	Running doesn’t interest me. I’m not 	 in running.
+3.	Soccer games excite James. He is 	 about playing soccer today.
+4.	Sam relaxes on the weekends. On Saturdays, he is usually 	.
+5.	These questions confuse me. I’m 	.
+
+
+    </p>
+
+  </section>
+
+  <main>
+    <p>🎯 Objectives:</p>
+    <p id="speaker"></p>
+    <p id="q"></p>
+    <p id="keyWords"></p>
+
+    <details id="definition">
+      <summary>Definition</summary>
+      <p id="def"></p>
+    </details>
+
+    <details id="illustrations" style="display:none;">
+      <summary>Illustration</summary>
+      <img id="image" alt="Illustration" width="200" height="200" style="display:none;">
+    </details>
+
+    <details id="englishDetails">
+      <summary>Audio Script</summary>
+      <p id="english"></p>
+    </details>
+
+    <details id="arabicDetails">
+      <summary>Arabic</summary>
+      <p id="arabic"></p>
+    </details>
+
+    <audio id="audio" controls>
+      <source src="" type="audio/mp3" />
+      Your browser does not support the audio element.
+    </audio>
+    <hr>
+
+    <div class="controls">
+      <input type="number" id="audioIndex" min="1" placeholder="#" />
+      <button id="search">&#128269;</button>
+      <button id="prev">&#9664;</button>
+      <button id="next">&#9654;</button>
+      <label>
+        <input type="checkbox" id="autoPlay" checked />
+        Auto play next audio clip
+      </label>
+      <p id="questionBasedOnAudio"></p>
+    </div>
+
+    <div>
+      <details id="answerDetails">
+        <summary>Answer</summary>
+        <p id="answer"></p>
+      </details>
+    </div>
+    <hr>
+
+    <small>💡 Tip: Use ← / → to navigate.</small>
+  </main>
+
+  <footer>
+    <p>Created by <span>Eltayeb Mohamed</span> | <span>© 2025 Eltayeb Mohamed</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const utterance = new SpeechSynthesisUtterance();
+    let currentAudioIndex = 0;
+
+    const Sentences = [
+      {
+        // 1
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Q3eSE_LS0_U06_02_Listening1_ActivitiesA_B_C`,
+        arabic: ``,
+        audio: `Q3eSE_LS0_U06_02_Listening1_ActivitiesA_B_C.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      {
+        // 2
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Hi!`,
+        arabic: ``,
+        audio: `hi.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+       {
+        // 3
+        speaker: `Sylvia Wong:`,
+        keyWord: `Health Watch`,
+        definition: ``,
+        english: `Welcome to Health Watch.`,
+        arabic: ``,
+        audio: `Welcome to Health Watch.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+       {
+        // 4
+        speaker: `Sylvia Wong:`,
+        keyWord: `show`,
+        definition: ``,
+        english: ``,
+        arabic: ``,
+        audio: `show number 42.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+       {
+        // 5
+        speaker: `Sylvia Wong:`,
+        keyWord: `weekly, health`,
+        definition: ``,
+        english: `This is the weekly podcast to teach you about health.`,
+        arabic: ``,
+        audio: `This is the weekly podcast to teach you about health.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+       {
+        // 6
+        speaker: `Sylvia Wong:`,
+        keyWord: `host`,
+        definition: ``,
+        english: `I’m your host, Sylvia Wong.`,
+        arabic: ``,
+        audio: `I’m your host, Sylvia Wong.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      {
+        // 7
+        speaker: ``,
+        keyWord: `host`,
+        definition: ``,
+        english: `I’m your host,`,
+        arabic: ``,
+        audio: `I’m your host.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      {
+        // 8
+        speaker: `Sylvia Wong:`,
+        keyWord: `host`,
+        definition: ``,
+        english: `I’m your host,`,
+        arabic: ``,
+        audio: `Sylvia Wong.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 9
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `host`,
+        definition: ``,
+        english: `I’m here today with Dr. Michael Smith.`,
+        arabic: ``,
+        audio: `I’m here today with Dr. Michael Smith.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      
+      // 10
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `stress`,
+        definition: ``,
+        english: `He’s here to talk to us about stress.`,
+        arabic: ``,
+        audio: `He’s here to talk to us about stress.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+       // 11
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `stress`,
+        definition: ``,
+        english: `Dr. Smith.`,
+        arabic: ``,
+        audio: `Dr Smith.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 12
+      
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `stress`,
+        definition: ``,
+        english: `Why is stress a big problem these days?`,
+        arabic: ``,
+        audio: `why is stress a big problem these days.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 13
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `stress`,
+        definition: ``,
+        english: `He’s here to talk to us about stress.`,
+        arabic: ``,
+        audio: `He’s here to talk to us about stress.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 14
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `problem`,
+        definition: ``,
+        english: `Well, Sylvia, it’s a very big problem.`,
+        arabic: ``,
+        audio: `Well, Sylvia, it’s a very big problem.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 15
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: `several reasons`,
+        definition: ``,
+        english: `for several reasons.`,
+        arabic: ``,
+        audio: `for several reasons.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 16
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: `several reasons`,
+        definition: ``,
+        english: `Well, Sylvia, it’s a very big problem for several reasons.`,
+        arabic: ``,
+        audio: `Well, Sylvia, it’s a very big problem for several reasons.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 17
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: `several reasons`,
+        definition: ``,
+        english: `Well, Sylvia, it’s a very big problem for several reasons.`,
+        arabic: ``,
+        audio: `Well, Sylvia, it’s a very big problem for several reasons.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 18
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `First, everyone is very busy .`,
+        arabic: ``,
+        audio: `First, everyone is very busy .mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 19
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `For example, a lot of people work full-time and have children.`,
+        arabic: ``,
+        audio: `For example, a lot of people work full-time and have children.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 20
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `For example,`,
+        arabic: ``,
+        audio: `For example.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 21
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `a lot of people work full-time,`,
+        arabic: ``,
+        audio: `a lot of people work full-time.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 22
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `and have children.`,
+        arabic: ``,
+        audio: `and have children.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 23
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `They don’t have time to relax.`,
+        arabic: ``,
+        audio: `They don’t have time to relax.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 24
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `That’s true.`,
+        arabic: ``,
+        audio: `That’s true.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 25
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `I’m very busy.`,
+        arabic: ``,
+        audio: `I’m very busy.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 26
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `What’s another reason?`,
+        arabic: ``,
+        audio: `What’s another reason.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 27
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Another cause of stress is money.`,
+        arabic: ``,
+        audio: `Another cause of stress is money.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 28
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Money problems are often very stressful.`,
+        arabic: ``,
+        audio: `Money problems are often very stressful.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 29
+      
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `How about students?`,
+        arabic: ``,
+        audio: `How about students.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 30
+      {
+        speaker: `Sylvia Wong:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Do they have a lot of stress?`,
+        arabic: ``,
+        audio: `Do they have a lot of stress.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 31
+     {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Oh, many students have serious  problems with stress.`,
+        arabic: ``,
+        audio: `Oh, many students have serious  problems with stress.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 32
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Sometimes they take classes and they work, so they’re very busy.`,
+        arabic: ``,
+        audio: `Sometimes they take classes and they work, so they’re very busy.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 33
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Sometimes they take classes and they work,`,
+        arabic: ``,
+        audio: `Sometimes they take classes and they work.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 34
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `so they’re very busy.`,
+        arabic: ``,
+        audio: `so they’re very busy.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 35
+      
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `They also feel stress because they worry about their grades.`,
+        arabic: ``,
+        audio: `They also feel stress because they worry about their grades.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 36
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `They also feel stress because.`,
+        arabic: ``,
+        audio: `They also feel stress because.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 37
+       {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `they worry about their grades.`,
+        arabic: ``,
+        audio: `they worry about their grades.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 38
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Right.`,
+        arabic: ``,
+        audio: `right.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 39
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Grades can be very stressful.`,
+        arabic: ``,
+        audio: `Grades can be very stressful.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      // 40
+      {
+        speaker: `Dr. Smith:`,
+        keyWord: ``,
+        definition: ``,
+        english: `Yes, and new students sometimes feel lonely because.`,
+        arabic: ``,
+        audio: `Yes, and new students sometimes feel lonely because.mp3`,
+        audioQuestion: ``,
+        answer: ``,
+        Image: ".jpg"
+      },
+      
+
+
+
+
+      
+      
+      
+      
+
+      
+      
+      
+
+
+
+
+      
+
+
+
+      
+      
+    ];
+
+    const q = document.getElementById("q");
+    const speaker = document.getElementById("speaker");
+    const keyWords = document.getElementById("keyWords");
+    const def = document.getElementById("def");
+    const english = document.getElementById("english");
+    const arabic = document.getElementById("arabic");
+    const audio = document.getElementById("audio");
+    const image = document.getElementById("image");
+    const illustrationDetails = document.getElementById("illustrations");
+    const questionBasedOnAudio = document.getElementById("questionBasedOnAudio");
+    const audioIndexInput = document.getElementById("audioIndex");
+    const autoPlayCheckbox = document.getElementById("autoPlay");
+
+    const definitionDetails = document.getElementById("definition");
+    const englishDetails = document.getElementById("englishDetails");
+    const arabicDetails = document.getElementById("arabicDetails");
+    const answer = document.getElementById("answer");
+    const answerDetails = document.getElementById("answerDetails");
+    const prevBtn = document.getElementById("prev");
+    const nextBtn = document.getElementById("next");
+
+    function updateButtonState() {
+      prevBtn.disabled = currentAudioIndex === 0;
+      nextBtn.disabled = currentAudioIndex === Sentences.length - 1;
+    }
+
+    function displayData() {
+      const s = Sentences[currentAudioIndex];
+      q.textContent = `${currentAudioIndex + 1}/${Sentences.length}`;
+      keyWords.textContent = s.keyWord || "";
+      speaker.textContent = s.speaker || "";
+      def.textContent = s.definition || "";
+      english.textContent = s.english || "";
+      arabic.textContent = s.arabic || "";
+      audio.src = s.audio || "";
+      answer.textContent = s.answer || "";
+      questionBasedOnAudio.textContent = s.audioQuestion || "";
+
+      // Show or hide answer, definition, etc.
+      answerDetails.style.display = s.answer?.trim() ? "block" : "none";
+      definitionDetails.style.display = s.definition?.trim() ? "block" : "none";
+      englishDetails.style.display = s.english?.trim() ? "block" : "none";
+      arabicDetails.style.display = s.arabic?.trim() ? "block" : "none";
+
+      // --- Image handling ---
+      if (s.Image && s.Image.trim() !== "" && s.Image !== ".jpg") {
+        const testImage = new Image();
+        testImage.onload = function () {
+          image.src = s.Image;
+          image.style.display = "block";
+          illustrationDetails.style.display = "block";
+        };
+        testImage.onerror = function () {
+          image.removeAttribute("src");
+          image.style.display = "none";
+          illustrationDetails.style.display = "none";
+        };
+        testImage.src = s.Image;
+      } else {
+        image.removeAttribute("src");
+        image.style.display = "none";
+        illustrationDetails.style.display = "none";
+      }
+
+      updateButtonState();
+    }
+
+    function resetDetails() {
+      definitionDetails.open = false;
+      englishDetails.open = false;
+      arabicDetails.open = false;
+      answerDetails.open = false;
+    }
+
+    function nextSentence() {
+      if (currentAudioIndex < Sentences.length - 1) {
+        currentAudioIndex++;
+        displayData();
+        resetDetails();
+        if (autoPlayCheckbox.checked) audio.play().catch(() => {});
+      }
+    }
+
+    function prevSentence() {
+      if (currentAudioIndex > 0) {
+        currentAudioIndex--;
+        displayData();
+        resetDetails();
+        if (autoPlayCheckbox.checked) audio.play().catch(() => {});
+      }
+    }
+
+    nextBtn.addEventListener("click", nextSentence);
+    prevBtn.addEventListener("click", prevSentence);
+
+    document.getElementById("search").addEventListener("click", () => {
+      const index = parseInt(audioIndexInput.value, 10) - 1;
+      if (index >= 0 && index < Sentences.length) {
+        currentAudioIndex = index;
+        displayData();
+      } else {
+        alert(`Enter a number between 1 and ${Sentences.length}`);
+      }
+    });
+
+    audioIndexInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") document.getElementById("search").click();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") nextSentence();
+      if (e.key === "ArrowLeft") prevSentence();
+    });
+
+    displayData();
+  </script>
+</body>
+</html>
